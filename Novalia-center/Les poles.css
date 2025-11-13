@@ -1,0 +1,123 @@
+/* ===== Logo NC vertical amélioré ===== */
+    .logo-vertical {
+      position: fixed;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      background: linear-gradient(135deg, #64b5f6, #90caf9); /* ألوان فاتحة */
+      width: 60px;
+      height: 60px;
+      border-radius: 0 15px 15px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+      box-shadow: 2px 2px 15px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+      cursor: pointer;
+      z-index: 1000;
+    }
+    
+    .logo-vertical:hover {
+      transform: translateY(-50%) scale(1.15);
+      background: linear-gradient(135deg, #42a5f5, #64b5f6);
+    }
+
+    /* خلفية متدرجة فاتحة */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #1e3a5f, #385a86, #6f95c7);
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+      color: #333;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Section */
+    .poles {
+      padding: 100px 20px;
+      backdrop-filter: blur(5px);
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 60px;
+      font-weight: 700;
+      color: #f0f3f7; /* أزرق للعنوان */
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      width: 90px;
+      height: 3px;
+      background: #64b5f6;
+      display: block;
+      margin: 14px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Grid */
+    .poles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Cards - effet verre */
+    .pole-card {
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .pole-card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    .pole-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .pole-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .card-content {
+      padding: 25px;
+      text-align: center;
+    }
+
+    .card-content h3 {
+      font-size: 1.4rem;
+      color: #1565c0; /* أزرق فاتح */
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    .card-content p {
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.6;
+    }

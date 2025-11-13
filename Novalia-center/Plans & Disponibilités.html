@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plans & Disponibilités | Novalia Center</title>
+   <link rel="icon" type="image/png" href="db5cef2a-bbce-4523-af31-814e2c5b124f.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="PLan.css">
+</head>
+<body>
+  <header>
+    <h1>Plans & Disponibilités - Novalia Center</h1>
+  </header>
+  <style>
+
+ body {
+      font-family: Arial, sans-serif;
+      background: #f7f6f4;
+      margin: 0;
+      color: #1a202c;
+    }
+    header {
+      background: #1e3a5f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 { margin: 0; }
+
+    .accordion {
+      max-width: 900px;
+      margin: 20px auto;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid #ddd;
+    }
+    logo {
+  margin-left: -35px; /* اسحبها لليسار (غيّر الرقم حسب رغبتك) */
+}
+
+.logo-img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #001486ea;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.08);
+}
+
+    .accordion-header {
+      background: #e9b949;
+      padding: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #1e3a5f;
+    }
+
+    .accordion-header:hover {
+      background: #f0c85a;
+    }
+
+    .accordion-content {
+      display: none;
+      padding: 20px;
+      background: white;
+    }
+
+    .accordion-content img {
+      max-width: 20%;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      display: block;       /* يجعلها عنصر بلوك */
+      margin-left: auto;    /* أوتوماتيك من اليسار */
+      margin-right: auto;   /* أوتوماتيك من اليمين */
+      width: 300px;         /* حجم الصورة (اختياري) */
+}
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #1e3a5f;
+      color: white;
+    }
+
+    .status-disponible {
+      background: #fff8dc;
+      color: #1e3a5f;
+      font-weight: bold;
+    }
+    .status-reserve {
+      background: #1e3a5f;
+      color: white;
+      font-weight: bold;
+    }
+    .status-vendu {
+      background: #fff;
+      color: #aaa;
+      text-decoration: line-through;
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn-whatsapp:hover {
+      background: #1ebe5d;
+    }
+
+  </style>
+
+  <div class="accordion">
+    <!-- Sous-sol -->
+    <div class="accordion-item">
+      <div class="accordion-header">🔹 Sous-sol <i class="fas fa-chevron-down"></i></div>
+      <div class="accordion-content">
+        <p></p>
+        <img src="plan-soussol.jpg" alt="Plan Sous-sol">
+        <table>
+          <tr><th>Local</th><th>Surface</th><th>Statut</th></tr>
+          <tr><td>Parking</td><td>_ </td><td class="status-disponible">Espace privative</td></tr>
+        </table>
+        <a href="https://wa.me/212763691657?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20local%20au%20Sous-sol%20du%20Novalia%20Center." target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Je suis intéressé</a>
+      </div>
+    </div>
+
+    <!-- Rez-de-jardin -->
+    <div class="accordion-item">
+      <div class="accordion-header">🔹 Rez-de-jardin <i class="fas fa-chevron-down"></i></div>
+      <div class="accordion-content">
+        <p></p>
+        <img src="Rez-de-jardin.jpg" alt="Plan Rez-de-jardin">
+        <table>
+          <tr><th>Local</th><th>Surface</th><th>Statut</th></tr>
+          <tr><td>Nº1</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº2</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº3</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº4</td><td>24 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº5</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº6</td><td>23 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº7</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº8</td><td>17 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº9</td><td>14 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº10</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº11</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº12</td><td>9 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº12BIS</td><td>10 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº13</td><td>15 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº14</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº15</td><td>11 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº15BIS</td><td>17 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº16</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº17</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº17BIS</td><td>17 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº18</td><td>150 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº19</td><td>_ </td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº20</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº21</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº22</td><td>27 m²</td><td class="status-disponible">Disponible</td></tr>
+        </table>
+        <a href="https://wa.me/212763961657?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20local%20au%20Rez-de-jardin%20du%20Novalia%20Center." target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Je suis intéressé</a>
+      </div>
+    </div>
+
+     <!-- Rez-de-chaussee -->
+    <div class="accordion-item">
+      <div class="accordion-header">🔹 Rez-de-chaussee <i class="fas fa-chevron-down"></i></div>
+      <div class="accordion-content">
+        <p></p>
+        <img src="Rez-de-chaussee.jpg" alt="Plan Rez-de-chaussee">
+        <table>
+          <tr><th>Local</th><th>Surface</th><th>Statut</th></tr>
+          <tr><td>Nº1</td><td>61 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº2</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº8</td><td>24 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº14</td><td>28 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº15</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº19</td><td>15 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº20</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº24</td><td>61 m²</td><td class="status-disponible">Disponible</td></tr>
+        </table>
+        <a href="https://wa.me/212763961657?text=Bonjour,%20je%20souhaite%20plus%20d'informations%20sur%20un%20local%20au%201er%20%C3%A9tage%20du%20Novalia%20Center." target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Je suis intéressé</a>
+      </div>
+    </div>
+
+
+    <!-- 1er étage -->
+    <div class="accordion-item">
+      <div class="accordion-header">🔹 1er étage <i class="fas fa-chevron-down"></i></div>
+      <div class="accordion-content">
+        <p></p>
+        <img src="1er etage.jpg" alt="Plan 1er étage">
+        <table>
+          <tr><th>Local</th><th>Surface</th><th>Statut</th></tr>
+          <tr><td>Nª1</td><td>21 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª2</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª3</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª3BIS</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª4</td><td>41 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª5BIS</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª6</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª11</td><td>17 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª13</td><td>28 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª14</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª15</td><td>21 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª16</td><td>12 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª20</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª20BIS</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª22</td><td>17 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªSM3</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªSM5</td><td>12 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªSM6</td><td>10 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªSM7</td><td>10 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªSM11</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªSM13</td><td>10 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªSM14</td><td>44 m²</td><td class="status-disponible">Disponible</td></tr>
+        </table>
+        <a href="https://wa.me/212763961657?text=Bonjour,%20je%20souhaite%20plus%20d'informations%20sur%20un%20local%20au%201er%20%C3%A9tage%20du%20Novalia%20Center." target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Je suis intéressé</a>
+      </div>
+    </div>
+
+    <!-- 2e étage -->
+    <div class="accordion-item">
+      <div class="accordion-header">🔹 2e étage <i class="fas fa-chevron-down"></i></div>
+      <div class="accordion-content">
+        <p></p>
+        <img src="2eme etage.jpg" alt="Plan 2e étage">
+        <table>
+          <tr><th>Local</th><th>Surface</th><th>Statut</th></tr>
+          <tr><td>Nª4</td><td>25 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª5</td><td>21 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª6</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª7</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª8</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª9</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª10</td><td>27 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª11</td><td>11 m²</td><td class="status-disponible">Disponible</td></tr>
+
+        </table>
+        <a href="https://wa.me/212763961657?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20local%20au%202e%20%C3%A9tage%20du%20Novalia%20Center." target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Je suis intéressé</a>
+      </div>
+    </div>
+
+    <!-- 3e étage -->
+    <div class="accordion-item">
+      <div class="accordion-header">🔹 3e étage <i class="fas fa-chevron-down"></i></div>
+      <div class="accordion-content">
+        <img src="3eme etage.jpg" alt="Plan 3e étage">
+        <table>
+          <tr><th>Local</th><th>Surface</th><th>Statut</th></tr>
+          <tr><td>Nª3</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª4</td><td>25 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª5</td><td>21 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª6</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª7</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª8</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª10</td><td>27 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª11</td><td>19 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª12</td><td>21 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nª16</td><td>17 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG1</td><td>13 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG2</td><td>10 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG3</td><td>10 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG4</td><td>10 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG5</td><td>12 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG7</td><td>15 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG8</td><td>10 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG11</td><td>18 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG12</td><td>15 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG13</td><td>13 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG14</td><td>12 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG17</td><td>14 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG20 / NªG21</td><td> 35 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG22B</td><td>13 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG23</td><td>12 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG24</td><td>15 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG25</td><td>17 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>NªG26</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+        </table>
+        <a href="https://wa.me/212763961657?text=Bonjour,%20je%20souhaite%20plus%20d'informations%20sur%20un%20local%20au%203e%20%C3%A9tage%20du%20Novalia%20Center." target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Je suis intéressé</a>
+      </div>
+    </div>
+
+    <!-- 4e étage -->
+    <div class="accordion-item">
+      <div class="accordion-header">🔹 4e étage <i class="fas fa-chevron-down"></i></div>
+      <div class="accordion-content">
+        <p></p>
+        <img src="4eme etage.jpg" alt="Plan 4e étage">
+        <table>
+          <tr><th>Local</th><th>Surface</th><th>Statut</th></tr>
+          <tr><td>Nº4</td><td>25 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº5</td><td>21 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº6</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº7</td><td>20 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº8</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº9</td><td>16 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº10</td><td>27 m²</td><td class="status-disponible">Disponible</td></tr>
+          <tr><td>Nº11</td><td>11 m²</td><td class="status-disponible">Disponible</td></tr>
+        </table>
+        <a href="https://wa.me/212763961657+?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20un%20local%20au%204e%20%C3%A9tage%20du%20Novalia%20Center." target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Je suis intéressé</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Gestion accordéon
+    document.querySelectorAll('.accordion-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const item = header.parentElement;
+        const content = item.querySelector('.accordion-content');
+
+        if (content.style.display === 'block') {
+          content.style.display = 'none';
+        } else {
+          document.querySelectorAll('.accordion-content').forEach(c => c.style.display = 'none');
+          content.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVALIA CENTER | Centre Commercial à Tanger</title>
+  <link rel="icon" type="image/png" href="db5cef2a-bbce-4523-af31-814e2c5b124f.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Novalia Center Tanger: locaux commerciaux modernes de 10m² à 150m² à vendre et à louer. Investissement rentable au cœur de Tanger.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;80&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="novalia.css">
+
+  <style>
+
+
+ /* تحسين الهيدر */
+header {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+header.scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* تحسين العناوين */
+h1, h2, h3 {
+  background: linear-gradient(90deg, #2b6cb0, #e9b949);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #2b6cb0; /* fallback */
+}
+body, p, span, li, a {
+  color: #1a202c;
+}
+
+/* تصميم الهيدر الأساسي */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  flex-wrap: nowrap; /* يمنع التحول إلى عمود */
+}
+
+header.scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* عناصر التنقل */
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  white-space: nowrap; /* يمنع كسر النص */
+}
+
+nav a:hover {
+  color: #0078ff;
+}
+
+/* تحسين العرض على الهواتف */
+@media (max-width: 768px) {
+  header {
+    padding: 10px 20px;
+    gap: 10px;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  header img,
+  .logo {
+    width: 90px; /* صغّر الشعار قليلاً */
+  }
+}
+
+/* لأصغر الشاشات */
+@media (max-width: 480px) {
+  header {
+    padding: 8px 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  nav {
+    gap: 6px;
+  }
+}
+
+/* بطاقات وأقسام */
+section.projet .bloc {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+section.projet .bloc:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+/* أزرار */
+.btn-primary {
+  background: linear-gradient(135deg, #2b6cb0, #215a9b);
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #215a9b, #2b6cb0);
+  transform: translateY(-4px) scale(1.05);
+}
+.btn-secondary {
+  border: 2px solid #fff;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(6px);
+}
+
+/* تأثير Parallax */
+.hero .bg {
+  background-attachment: fixed;
+  transform: scale(1.05);
+}
+
+/* الفوتر */
+footer {
+  background: #111827;
+}
+.footer-links a:hover {
+  color: #e9b949;
+}
+.social-links a:hover {
+  transform: scale(1.2);
+  background: #e9b949;
+  color: #111827;
+}
+
+/* الألوان العامة */
+:root {
+  --primary: #2b6cb0;
+  --primary-dark: #215a9b;
+  --secondary: #e9b949;
+  --dark: #1a202c;
+  --light: #f7f6f4;
+  --gray: #5b6168;
+  --white: #ffffff;
+  --card-shadow: 0 6px 20px rgba(10, 10, 20, .1);
+  --transition: all 0.3s ease;
+}
+
+/* إعدادات عامة */
+body {
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  background-color: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+  margin: 0;
+}
+body[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+.container {
+  width: min(1200px, 94%);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* الهيدر */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0 60px 60px; 
+  width: calc(100% + 50px);  
+  margin-left: -60px;  
+  margin-right: -50px;      
+  position: sticky;
+  top: 0;
+  background-color: var(--light);
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.brand {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.logo {
+  margin-left: 9px;
+}
+
+.logo-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #c2c3c5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+.logo-img:hover {
+  transform: scale(1.08);
+}
+
+/* القائمة */
+nav {
+  display: flex;
+  gap: 25px;
+  position: relative;
+  align-items: center;
+}
+nav a {
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+  font-size: 0.95rem;
+  transition: var(--transition);
+  padding: 8px 0;
+}
+nav a:hover {
+  color: var(--primary);
+}
+
+/* قائمة Les pôles */
+.poles-menu {
+  position: relative;
+}
+.poles-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--white);
+  padding: 10px 15px;
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(5px);
+  transition: var(--transition);
+  font-size: 0.95rem;
+  white-space: nowrap;
+  z-index: 200;
+}
+body[dir="rtl"] .poles-icons {
+  left: auto;
+  right: 0;
+}
+.poles-icons a {
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: var(--transition);
+  color: var(--dark);
+  text-decoration: none;
+}
+.poles-icons a:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+.poles-menu:hover .poles-icons {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* منتقي اللغة */
+.language-selector {
+  position: relative;
+  margin-left: 15px;
+}
+.language-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid rgba(43, 108, 176, 0.2);
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+.language-button:hover {
+  background-color: rgba(43, 108, 176, 0.05);
+  border-color: rgba(43, 108, 176, 0.4);
+}
+.language-button img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.language-options {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  padding: 8px;
+  z-index: 1000;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 140px;
+  margin-top: 5px;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+.language-options.show {
+  display: flex;
+  animation: fadeIn 0.2s ease;
+}
+.language-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: 0.9rem;
+}
+.language-option:hover {
+  background-color: rgba(43, 108, 176, 0.1);
+}
+
+/* الـHero */
+.hero {
+  height: 85vh;
+  min-height: 550px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  margin: 20px 0 40px;
+  box-shadow: var(--card-shadow);
+  z-index: 1;
+}
+.hero .bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: contrast(.95) saturate(.9);
+}
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(5, 10, 20, 0.7), rgba(5, 10, 20, 0.4));
+  z-index: 1;
+}
+.hero .content {
+  position: relative;
+  z-index: 2;
+  color: #ffffff !important;
+  padding: 40px;
+  max-width: 700px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero .content h1,
+.hero .content p {
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+  color: #eee6e6 !important;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+  opacity: 1;
+  animation: fadeInDown 1s ease forwards;
+}
+.hero .content p {
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* باقي التنسيقات */
+section.map iframe {
+  width: 100%;
+  height: 250px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+}
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 4px;
+  background: linear-gradient(90deg, #2b6cb0, #e9b949);
+}
+
+/* دعم RTL */
+body[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+body[dir="rtl"] * {
+  direction: rtl;
+  text-align: right;
+}
+body:not([dir="rtl"]) {
+  direction: ltr;
+  text-align: left;
+}
+
+/* تحسين الظهور */
+main, header, section, footer {
+  position: relative;
+  z-index: 10;
+}
+ /* تحسينات للهواتف */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+      }
+      
+      nav {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      
+      .language-selector {
+        margin-left: auto;
+      }
+    }
+
+  #chatbot-toggle {
+    position: fixed;
+    bottom: 20px; right: 20px;
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    color: #fff; width: 60px; height: 60px;
+    border-radius: 50%; font-size: 26px;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, background 0.3s ease;
+    z-index: 1000;
+  }
+  #chatbot-toggle:hover { transform: scale(1.1); background: linear-gradient(135deg, #1e40af, #1e3a8a);}
+  #chatbot-container {
+    position: fixed; bottom: 90px; right: 20px;
+    width: 380px; height: 520px;
+    background: #fff; border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    display: none; flex-direction: column;
+    overflow: hidden; z-index: 1000;
+    animation: fadeInUp 0.3s ease;
+  }
+  @keyframes fadeInUp { from {opacity:0;transform:translateY(40px);} to {opacity:1;transform:translateY(0);} }
+  #chatbot-header {
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    color: #fff; padding: 14px;
+    font-weight: 600; font-size: 16px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  #chatbot-header button { background:none; border:none; color:#fff; font-size:20px; cursor:pointer; }
+  #chatbot-messages { flex:1; padding:14px; overflow-y:auto; display:flex; flex-direction:column; gap:10px; background:#f9fafb; }
+  .message { padding:10px 14px; border-radius:12px; max-width:85%; font-size:14px; line-height:1.5; word-wrap:break-word; }
+  .bot { align-self:flex-start; background:#e5e7eb; color:#111827; }
+  .user { align-self:flex-end; background:#2563eb; color:#fff; }
+  #chatbot-input { display:flex; border-top:1px solid #e5e7eb; background:#fff; }
+  #chatbot-input input { flex:1; border:none; padding:12px; font-size:14px; outline:none; }
+  #chatbot-input button { background:#2563eb; border:none; color:#fff; padding:12px 16px; cursor:pointer; transition:background 0.3s; }
+  #chatbot-input button:hover { background:#1e40af; }
+
+  /* أزرار الاقتراح */
+  .suggestions { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .suggestion-btn {
+    background:#2563eb; color:#fff; border:none;
+    border-radius:8px; padding:6px 10px;
+    font-size:13px; cursor:pointer;
+    transition: background 0.3s;
+  }
+
+
+.social-links a {
+  background: rgba(255,255,255,0.08);
+  color: #f1f5f9;
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+.social-links a:hover {
+  background: #e9b949;
+  color: #111827;
+  transform: scale(1.15);
+  box-shadow: 0 0 12px rgba(233, 185, 73, 0.4);
+}
+
+/* زر واتساب */
+#whatsapp-btn {
+  position: fixed;
+  bottom: 95px;
+  right: 20px;
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 26px;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+#whatsapp-btn:hover {
+  transform: scale(1.1) rotate(8deg);
+  box-shadow: 0 8px 22px rgba(37, 211, 102, 0.4);
+}
+
+/* زر البحث (lupa) */
+#search-btn {
+  position: fixed;
+  bottom: 165px;
+  right: 20px;
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #2b6cb0, #1e3a8a);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+#search-btn:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+}
+
+/* تحسين الشات بوت */
+#chatbot-container {
+  border: 1px solid rgba(0,0,0,0.1);
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.85);
+  animation: fadeInUp 0.4s ease;
+}
+#chatbot-header {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb, #38bdf8);
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+}
+#chatbot-toggle {
+  background: radial-gradient(circle at 30% 30%, #2563eb, #1e3a8a);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+#chatbot-toggle:hover {
+  transform: scale(1.15) rotate(-6deg);
+  background: radial-gradient(circle at 70% 70%, #1e3a8a, #2563eb);
+}
+
+/* تحسين المظهر العام للرسائل */
+.bot {
+  background: #e2e8f0;
+  border: 1px solid #cbd5e1;
+}
+.user {
+  background: linear-gradient(135deg, #2563eb, #1e3a8a);
+  box-shadow: 0 2px 8px rgba(30,58,138,0.3);
+}
+
+
+
+ footer {
+      background: var(--dark);
+      color: var(--white);
+      padding: 40px 20px;
+      margin-top: 40px;
+      position: relative;
+    }
+    footer::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, #2b6cb0, #e9b949);
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-section h3 {
+      margin-bottom: 15px;
+      color: var(--secondary);
+    }
+
+    .footer-section p, .footer-section a {
+      margin: 5px 0;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .footer-links a {
+      display: block;
+      margin: 5px 0;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .social-links a {
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      transition: var(--transition);
+      color: var(--white);
+    }
+
+    .social-links a:hover {
+      background: var(--white);
+      color: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      padding-top: 10px;
+      font-size: 0.9rem;
+    }
+
+    /* === التعديل المهم: اجعل عناصر .reveal مرئية افتراضياً === */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: all 0.8s ease;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* تحسينات للهواتف */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+      }
+      
+      nav {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      
+      .language-selector {
+        margin-left: auto;
+      }
+    }
+
+  #chatbot-toggle {
+    position: fixed;
+    bottom: 20px; right: 20px;
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    color: #fff; width: 60px; height: 60px;
+    border-radius: 50%; font-size: 26px;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, background 0.3s ease;
+    z-index: 1000;
+  }
+  #chatbot-toggle:hover { transform: scale(1.1); background: linear-gradient(135deg, #1e40af, #1e3a8a);}
+
+  /* 📱 تحسين العرض على الهواتف */
+@media (max-width: 768px) {
+
+  /* الهيدر */
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+    width: 100%;
+    margin: 0;
+  }
+
+  nav {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    text-align: left;
+  }
+
+  nav a {
+    font-size: 1rem;
+    padding: 10px 0;
+  }
+
+  /* الهيرو */
+  .hero {
+    height: auto;
+    min-height: 60vh;
+  }
+
+  .hero .content {
+    padding: 20px;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .hero .content h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+
+  .hero .content p {
+    font-size: 1rem;
+  }
+
+  /* الأقسام العامة */
+  section {
+    padding: 40px 20px;
+  }
+
+  section.projet .bloc {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  /* الشبكة */
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  /* الأزرار العائمة (واتساب - شات بوت) */
+  #whatsapp-btn,
+  #chatbot-toggle,
+  #search-btn {
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 15px;
+  }
+
+  #chatbot-container {
+    width: 90%;
+    height: 75vh;
+    right: 5%;
+    bottom: 90px;
+  }
+
+  /* النصوص والفقرات */
+  p, span, li, a {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+}
+
+/* 📱 تحسين العرض على الشاشات الصغيرة جدًا (أقل من 480px) */
+@media (max-width: 480px) {
+  .hero .content h1 {
+    font-size: 1.5rem;
+  }
+  .hero .content p {
+    font-size: 0.9rem;
+  }
+  nav a {
+    font-size: 0.9rem;
+  }
+}
+
+
+  </style>
+
+</head>
+<body>
+  
+<!-- 🔹 الزر -->
+<div id="chatbot-toggle">💬</div>
+
+<!-- 🔹 نافذة البوت -->
+<div id="chatbot-container">
+  <div id="chatbot-header">
+    Novalia Assistant
+    <button onclick="toggleChatbot()">✖</button>
+  </div>
+  <div id="chatbot-messages">
+    <div class="message bot">
+      👋 Bonjour ! Je suis l'assistant virtuel de <b>Novalia Center</b>.<br>
+      Voici quelques thèmes sur lesquels je peux vous aider :
+      <div class="suggestions">
+        <button class="suggestion-btn" onclick="autoFill('Locaux commerciaux')">🏢 Locaux</button>
+        <button class="suggestion-btn" onclick="autoFill('Pôle médical')">🏥 Médical</button>
+        <button class="suggestion-btn" onclick="autoFill('Coworking')">💻 Coworking</button>
+        <button class="suggestion-btn" onclick="autoFill('Événements')">🎭 Loisirs</button>
+        <button class="suggestion-btn" onclick="autoFill('Visite')">👀 Visite</button>
+      </div>
+    </div>
+  </div>
+  <div id="chatbot-input">
+    <input type="text" id="chatbot-text" placeholder="Écrivez votre message...">
+    <button onclick="sendMessage()">➤</button>
+  </div>
+</div>
+
+  <script src="novalia-center.JS"></script>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo"> 
+      <img src="db5cef2a-bbce-4523-af31-814e2c5b124f.jpg" alt="Novalia Center Logo" class="logo-img">
+     
+  </div>
+        <div class="brand-text">
+          <h1>NOVALIA CENTER</h1>
+          <small>HUB ECONOMIQUE URBAIN - TANGER MAROC</small>
+        </div>
+      </div>
+      <nav>
+        <a href="#about" data-translate="menu.about">À propos</a>
+        <a href="Plans & Disponibilités.html" data-translate="menu.plans">Plans & Disponibilités</a>
+        <div class="poles-menu">
+          <a href="Les pôles.html" id="poles-link" data-translate="menu.poles">Les pôles</a>
+          <div class="poles-icons">
+            <a href="Les pôles.html" data-translate="poles.commerce">Commerces & Restauration</a>
+            <a href="Les pôles.html" data-translate="poles.medical">Pôle Médical</a>
+            <a href="Les pôles.html" data-translate="poles.coworking">Coworking & Pépinière</a>
+            <a href="Les pôles.html" data-translate="poles.cultural">Espaces Culturels & Artistiques</a>
+            <a href="Les pôles.html" data-translate="poles.leisure">Loisirs</a>
+            <a href="Les pôles.html" data-translate="poles.kids">Enfants & Novalia Kids</a>
+            <a href="Les pôles.html" data-translate="poles.outlet">Outlet / Braderie</a>
+            <a href="Les pôles.html" data-translate="poles.food">Food Court</a>
+          </div>
+        </div>
+        <a href="Événements & Galerie.HTML" data-translate="menu.events">Événements & Galerie</a>
+        <a href="Investisseurs.html" data-translate="menu.investors">Investisseurs</a>
+        
+        <div class="language-selector">
+          <div class="language-button" id="languageButton">
+            <span id="currentLanguage">Français</span>
+            <i class="fas fa-chevron-down" style="font-size: 12px;"></i>
+          </div>
+          <div class="language-options" id="languageOptions">
+            <div class="language-option" data-lang="fr">
+              <span>Français</span>
+            </div>
+            <div class="language-option" data-lang="en">
+              <span>English</span>
+            </div>
+            <div class="language-option" data-lang="ar">
+              <span>العربية</span>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="bg" style="background-image:url('cs_tanger_dd_01.jpg')"></div>
+      <div class="overlay"></div>
+      <div class="content">
+        <h1 class="reveal" data-translate="hero.title">NOVALIA CENTER — Au cœur de Tanger</h1>
+        <p class="reveal" data-translate="hero.description">Novalia Center est un hub économique urbain innovant, réunissant commerces, santé, coworking, culture et loisirs en un seul lieu.
+        Conçu pour soutenir l'économie locale, il valorise le commerce de proximité, crée des opportunités pour les entrepreneurs et offre un espace moderne et dynamique pour les habitants de la ville.</p>
+        <div class="cta-buttons reveal" style="display:flex; gap:15px; flex-wrap:wrap;">
+          <a href="https://wa.me/212763961657?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20les%20espaces%20du%20Novalia%20Center." target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> <span data-translate="hero.contact">Contactez-nous</span></a>
+          <a href="#projet" class="btn btn-secondary"><i class="fas fa-search"></i> <span data-translate="hero.discover">Découvrir le projet</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2 class="reveal" data-translate="about.title">À propos de Novalia Center</h2>
+      <p class="reveal" data-translate="about.description">Novalia Center est un marché moderne qui propose des magasins commerciaux à la vente et à la location. Il contient environ 200 magasins, avec des superficies allant de 10m² à 150m². C’est un espace idéal pour investir, travailler et développer vos activités au cœur de Tanger. Conçu pour soutenir l’économie locale, il valorise le commerce de proximité, crée des opportunités pour les entrepreneurs et offre un espace moderne et dynamique pour les habitants de la ville.</p>
+    </section>
+
+    <section id="projet" class="projet">
+      <h2 class="reveal" data-translate="project.title">Notre projet</h2>
+      <div class="bloc reveal">
+        <h3 data-translate="project.section1.title">1. Introduction</h3>
+        <p data-translate="project.section1.content">Novalia Center est un hub économique urbain de nouvelle génération, pensé pour rapprocher le commerce, la santé, l'innovation et la culture au cœur de la ville.<br>
+        Plus qu'un simple bâtiment, c'est un espace de vie et d'opportunités, conçu pour soutenir l'économie locale et offrir un cadre moderne aux entrepreneurs, aux professionnels et aux familles.</p>
+      </div>
+      <div class="bloc reveal">
+        <h3 data-translate="project.section2.title">2. Vision et Mission</h3>
+        <p><strong data-translate="project.section2.vision_label">Notre vision :</strong> <span data-translate="project.section2.vision">créer un réseau de centres urbains qui dynamisent les quartiers, valorisent les commerces de proximité et favorisent l’innovation.</span><br>
+        <strong data-translate="project.section2.mission_label">Notre mission :</strong> <span data-translate="project.section2.mission">offrir un espace moderne, fonctionnel et accessible, réunissant en un seul lieu des activités commerciales, médicales, professionnelles, culturelles et de loisirs.</span></p>
+      </div>
+      <div class="bloc reveal">
+        <h3 data-translate="project.section3.title">3. Un projet innovant</h3>
+        <p data-translate="project.section3.content">Né initialement sous le nom Novalia'ART, le projet a évolué pour devenir Novalia Center afin de mieux refléter son ambition :<br>
+        • Allier commerce et art, en intégrant des espaces culturels et artistiques.<br>
+        • Favoriser la complémentarité entre les pôles : médical, coworking, événementiel, loisirs, restauration.<br>
+        • Créer une nouvelle dynamique économique et sociale au service des habitants et des entrepreneurs.</p>
+      </div>
+      <div class="bloc reveal">
+        <h3 data-translate="project.section4.title">4. Novalia en chiffres</h3>
+        <p data-translate="project.section4.content">10 000 m² bruts, dont 6 000 m² nets commercialisables.<br>
+        Plus de 150 locaux de 12 à 80 m².<br>
+        Des pôles dédiés : commerce, santé, coworking, événements, loisirs enfants, food court, outlet.<br>
+        Un projet pensé pour générer des centaines d'emplois directs et indirects.</p>
+      </div>
+      <div class="bloc reveal">
+        <h3 data-translate="project.section5.title">5. Ancrage territorial</h3>
+        <p data-translate="project.section5.content">Novalia Center s'inscrit dans une logique de proximité et d'inclusion :<br>
+        • Mettre en valeur les acteurs locaux (médecins, commerçants, artisans, entrepreneurs).<br>
+        • Encourager l'installation de TPE et PME dans un environnement moderne et attractif.<br>
+        • Soutenir la création d'emplois et la vitalité économique de la ville.</p>
+      </div>
+    </section>
+
+    <section id="actualites" class="actualites">
+      <h2 class="reveal" data-translate="news.title">Actualités & Événements</h2>
+      <p class="reveal" data-translate="news.description">Suivez l'actualité de Novalia Center et découvrez les événements qui rythment la vie du projet : avancement du chantier, portes ouvertes, rencontres professionnelles et animations culturelles.</p>
+    </section>
+
+    <section id="location" class="map">
+        <h2 data-translate="location.title">Notre Localisation</h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.5813409677967!2d-5.82031143938796!3d35.78565912434595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0c79002bd95665%3A0x7816e064aa9b1af1!2sNovalia%20center!5e0!3m2!1sar!2sma!4v1759002856531!5m2!1sar!2sma" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 data-translate="footer.contact">Contact</h3>
+          <a href="tel: +212 763-691657" class="phone" >+212 763-691657</a><br>
+          <a href="tel: +212 661-280047" class="phone" >+212 661-280047</a>
+          <p><i class="fas fa-envelope"></i> novaliacenter1@gmail.com</p>
+          <p><i class="fas fa-map-marker-alt"></i> Tanger, Maroc</p>
+        </div>
+        <div class="footer-section footer-links">
+          <h3 data-translate="footer.links">Liens rapides</h3>
+          <a href="#À propos" data-translate="menu.about">À propos</a>
+          <a href="Plans & Disponibilités.html" data-translate="menu.plans">Plans & Disponibilités</a>
+          <a href="Les pôles.html" data-translate="menu.les pôles">Les pôles</a>
+          <a href="Événements & Galerie.html" data-translate="menu.events">Événements & Galerie</a>
+          <a href="Investisseurs.html" data-translate="menu.Investisseurs">Investisseurs</a>
+        </div>
+        <div class="footer-section">
+          <h3 data-translate="footer.follow">Suivez-nous</h3>
+          <div class="social-links">
+            <a href="https://www.facebook.com/Novalia Center"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/novaliacenter1"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/212763961657" target="_blank">
+    <i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2024 Novalia Center. <span data-translate="footer.rights">Tous droits réservés.</span>
+      </div>
+    </footer>
+  </div>
+  <script>
+
+ const toggleBtn = document.getElementById("chatbot-toggle");
+  const chatbot = document.getElementById("chatbot-container");
+  const messages = document.getElementById("chatbot-messages");
+  const input = document.getElementById("chatbot-text");
+
+  toggleBtn.addEventListener("click", toggleChatbot);
+  input.addEventListener("keypress", e => { if (e.key === "Enter") sendMessage(); });
+
+  function toggleChatbot() {
+    chatbot.style.display = chatbot.style.display === "flex" ? "none" : "flex";
+  }
+
+  function addMessage(text, sender) {
+    const msg = document.createElement("div");
+    msg.className = "message " + sender;
+    msg.innerHTML = text; // يسمح باستخدام HTML منسق
+    messages.appendChild(msg);
+    messages.scrollTop = messages.scrollHeight;
+  }
+
+  function autoFill(question) {
+    input.value = question;
+    sendMessage();
+  }
+
+  function sendMessage() {
+    const text = input.value.trim();
+    if (!text) return;
+    addMessage(text, "user");
+    input.value = "";
+
+    setTimeout(() => {
+      const reply = getBotReply(text.toLowerCase());
+      addMessage(reply, "bot");
+    }, 600);
+  }
+
+  function getBotReply(text) {
+    // ✅ Questions générales
+    if (text.includes("qu'est-ce") || text.includes("novalia")) 
+      return "🏢 <b>Novalia Center</b> est un hub économique urbain innovant à Tanger, combinant commerce, santé, innovation et culture.";
+    if (text.includes("où est situé") || text.includes("localisation")) 
+      return "📍 Le projet est situé <b>au cœur de Tanger</b>, dans une zone stratégique et accessible.";
+    if (text.includes("horaire") || text.includes("ouverture")) 
+      return "🕒 Horaires d'ouverture : <br>• Lundi - Samedi : 9h00 - 21h00<br>• Dimanche : 10h00 - 18h00";
+    if (text.includes("parking")) 
+      return "🚗 Oui, <b>parking moderne et sécurisé</b> disponible (souterrain + extérieur).";
+
+    // ✅ Locaux commerciaux
+    if (text.includes("locaux") || text.includes("surface")) 
+      return "🏢 Locaux disponibles : <br>• Surfaces : 10m² à 150m²<br>• Usage : commercial & professionnel<br>• Plusieurs étages disponibles.";
+    if (text.includes("prix") || text.includes("vente") || text.includes("location")) 
+      return "💰 Les prix varient selon surface et étage :<br>• Location : à partir de 1500 MAD/mois<br>• Vente : prix sur demande.";
+    if (text.includes("réservation")) 
+      return "📝 Conditions de réservation : acompte de 10% du montant total.";
+    if (text.includes("paiement") || text.includes("crédit")) 
+      return "💳 Modalités de paiement :<br>• Comptant<br>• Crédit bancaire<br>• Échéancier flexible.";
+    if (text.includes("aménagement")) 
+      return "🔧 L’aménagement est à la charge de l'acquéreur/locataire.";
+    if (text.includes("équipés") || text.includes("électricité") || text.includes("clim")) 
+      return "⚡ Tous les locaux sont raccordés : électricité, eau et climatisation.";
+
+    // ✅ Pôle médical
+    if (text.includes("médical") || text.includes("cabinet")) 
+      return "🏥 Pôle médical :<br>• Cabinets de 60 m², 80 m²…<br>• Entrée indépendante<br>• Ascenseurs adaptés patients/matériel<br>• Parkings réservés.";
+
+    // ✅ Coworking & pépinière
+    if (text.includes("coworking")) 
+      return "💻 Espace coworking disponible :<br>• Abonnement journée, mois, année<br>• Salles de réunion incluses<br>• Internet haut débit fourni.";
+    
+    // ✅ Loisirs & culture
+    if (text.includes("atelier") || text.includes("artistique")) 
+      return "🎨 Ateliers artistiques prévus : musique, peinture, théâtre.";
+    if (text.includes("événement") || text.includes("culturel")) 
+      return "🎭 Oui, des <b>événements culturels et expositions</b> seront organisés régulièrement.";
+    if (text.includes("kids") || text.includes("enfant") || text.includes("garderie")) 
+      return "👶 Un espace <b>Novalia Kids</b> et garderie disponibles.";
+    if (text.includes("privé") || text.includes("conférence")) 
+      return "📢 L'espace peut être loué pour conférences et événements privés.";
+
+    // ✅ Services & facilités
+    if (text.includes("restaurant") || text.includes("food")) 
+      return "🍽️ Un <b>food court</b> et plusieurs restaurants sur place.";
+    if (text.includes("mobilité réduite")) 
+      return "♿ Accessible aux personnes à mobilité réduite (ascenseurs, rampes).";
+    if (text.includes("wifi")) 
+      return "📶 Wi-Fi gratuit dans les espaces publics.";
+
+    // ✅ Visites & contact
+    if (text.includes("visite") || text.includes("visiter")) 
+      return "👀 Pour visiter un local : prenez rendez-vous avec un conseiller.";
+    if (text.includes("rendez-vous")) 
+      return "📅 Contactez-nous pour fixer un rendez-vous personnalisé.";
+    if (text.includes("document")) 
+      return "📂 Documents nécessaires : CIN + justificatif de revenu.";
+    if (text.includes("coordonnée") || text.includes("rappel")) 
+      return "📞 Laissez vos coordonnées et nous vous rappellerons rapidement.";
+
+    // ✅ Défaut
+    return "🤖 Je peux répondre sur :<br>🏢 Locaux<br>🏥 Médical<br>💻 Coworking<br>🎭 Loisirs<br>🍽️ Services<br>👀 Visites.<br>Essayez une question 😉";
+  }
+
+
+   window.addEventListener("scroll", function() {
+    const header = document.querySelector("header");
+    header.classList.toggle("scrolled", window.scrollY > 50);
+  });
+
+
+
+   // ترجمة النصوص
+    const translations = {
+      fr: {
+        "language": "Français",
+        "language_fr": "Français",
+        "language_en": "English",
+        "language_ar": "العربية",
+        "menu.home": "Accueil",
+        "menu.about": "À propos",
+        "menu.plans": "Plans & Disponibilités",
+        "menu.poles": "Les pôles",
+        "poles.commerce": "Commerces & Restauration",
+        "poles.medical": "Pôle Médical",
+        "poles.coworking": "Coworking & Pépinière",
+        "poles.cultural": "Espaces Culturels & Artistiques",
+        "poles.leisure": "Loisirs",
+        "poles.kids": "Enfants & Novalia Kids",
+        "poles.outlet": "Outlet / Braderie",
+        "poles.food": "Food Court",
+        "menu.events": "Événements & Galerie",
+        "menu.investors": "Investisseurs",
+        "hero.title": "NOVALIA CENTER — Au cœur de Tanger",
+        "hero.description": "Novalia Center est un hub économique urbain innovant, réunissant commerces, santé, coworking, culture et loisirs en un seul lieu. Conçu pour soutenir l’économie locale, il valorise le commerce de proximité, crée des opportunités pour les entrepreneurs et offre un espace moderne et dynamique pour les habitants de la ville.",
+        "hero.contact": "Contactez-nous",
+        "hero.discover": "Découvrir le projet",
+        "about.title": "À propos de Novalia Center",
+        "about.description": "Novalia Center est un marché moderne qui propose des magasins commerciaux à la vente et à la location. Il contient environ 200 magasins, avec des superficies allant de 10m² à 150m². C’est un espace idéal pour investir, travailler et développer vos activités au cœur de Tanger. Conçu pour soutenir l’économie locale, il valorise le commerce de proximité, crée des opportunités pour les entrepreneurs et offre un espace moderne et dynamique pour les habitants de la ville.",
+        "project.title": "Notre projet",
+        "project.section1.title": "1. Introduction",
+        "project.section1.content": "Novalia Center est un hub économique urbain de nouvelle génération, pensé pour rapprocher le commerce, la santé, l’innovation et la culture au cœur de la ville.<br>Plus qu’un simple bâtiment, c’est un espace de vie et d’opportunités, conçu pour soutenir l’économie locale et offrir un cadre moderne aux entrepreneurs, aux professionnels et aux familles.",
+        "project.section2.title": "2. Vision et Mission",
+        "project.section2.vision_label": "Notre vision :",
+        "project.section2.vision": "créer un réseau de centres urbains qui dynamisent les quartiers, valorisent les commerces de proximité et favorisent l’innovation.",
+        "project.section2.mission_label": "Notre mission :",
+        "project.section2.mission": "offrir un espace moderne, fonctionnel et accessible, réunissant en un seul lieu des activités commerciales, médicales, professionnelles, culturelles et de loisirs.",
+        "project.section3.title": "3. Un projet innovant",
+        "project.section3.content": "Né initialement sous le nom SHOP'ART, le projet a évolué pour devenir Novalia Center afin de mieux refléter son ambition :<br>• Allier commerce et art, en intégrant des espaces culturels et artistiques.<br>• Favoriser la complémentarité entre les pôles : médical, coworking, événementiel, loisirs, restauration.<br>• Créer une nouvelle dynamique économique et sociale au service des habitants et des entrepreneurs.",
+        "project.section4.title": "4. Novalia en chiffres",
+        "project.section4.content": "10 000 m² bruts, dont 6 000 m² nets commercialisables.<br>Plus de 150 locaux de 12 à 80 m².<br>Des pôles dédiés : commerce, santé, coworking, événements, loisirs enfants, food court, outlet.<br>Un projet pensé pour générer des centaines d’emplois directs et indirects.",
+        "project.section5.title": "5. Ancrage territorial",
+        "project.section5.content": "Novalia Center s'inscrit dans une logique de proximity et d'inclusion :<br>• Mettre en valeur les acteurs locaux (médecins, commerçants, artisans, entrepreneurs).<br>• Encourager l’installation de TPE et PME dans un environnement moderne et attractif.<br>• Soutenir la création d’emplois et la vitalité économique de la ville.",
+        "news.title": "Actualités & Événements",
+        "news.description": "Suivez l'actualité de Novalia Center et découvrez les événements qui rythment la vie du projet : avancement du chantier, portes ouvertes, rencontres professionnelles et animations culturelles.",
+        "location.title": "Notre Localisation",
+        "footer.contact": "Contact",
+        "footer.address": "Tanger, Maroc",
+        "footer.links": "Liens rapides",
+        "footer.follow": "Suivez-nous",
+        "footer.rights": "Tous droits réservés."
+      },
+      en: {
+        "language": "English",
+        "language_fr": "French",
+        "language_en": "English",
+        "language_ar": "Arabic",
+        "menu.home": "Home",
+        "menu.about": "About",
+        "menu.plans": "Plans & Availability",
+        "menu.poles": "The Poles",
+        "poles.commerce": "Commerce & Restaurants",
+        "poles.medical": "Medical Pole",
+        "poles.coworking": "Coworking & Incubator",
+        "poles.cultural": "Cultural & Artistic Spaces",
+        "poles.leisure": "Leisure",
+        "poles.kids": "Children & Novalia Kids",
+        "poles.outlet": "Outlet / Sale",
+        "poles.food": "Food Court",
+        "menu.events": "Events & Gallery",
+        "menu.investors": "Investors",
+        "hero.title": "NOVALIA CENTER — In the heart of Tangier",
+        "hero.description": "Novalia Center is an innovative urban economic hub, bringing together commerce, healthcare, coworking, culture and leisure in one place. Designed to support the local economy, it promotes neighborhood commerce, creates opportunities for entrepreneurs and offers a modern and dynamic space for the city's residents.",
+        "hero.contact": "Contact us",
+        "hero.discover": "Discover the project",
+        "about.title": "About Novalia Center",
+        "about.description": "Novalia Center is a modern market offering commercial premises for sale and rent. It contains around 200 shops, with areas ranging from 10m² to 150m². It's the ideal space to invest, work and develop your activities in the heart of Tangier. Designed to support the local economy, it promotes neighborhood commerce, creates opportunities for entrepreneurs and offers a modern and dynamic space for the city's residents.",
+        "project.title": "Our project",
+        "project.section1.title": "1. Introduction",
+        "project.section1.content": "Novalia Center is a next-generation urban economic hub, designed to bring commerce, healthcare, innovation and culture to the heart of the city.<br>More than just a building, it's a living space full of opportunities, designed to support the local economy and provide a modern framework for entrepreneurs, professionals and families.",
+        "project.section2.title": "2. Vision and Mission",
+        "project.section2.vision_label": "Our vision:",
+        "project.section2.vision": "create a network of urban centers that energize neighborhoods, promote local businesses and foster innovation.",
+        "project.section2.mission_label": "Our mission:",
+        "project.section2.mission": "to provide a modern, functional and accessible space, bringing together commercial, medical, professional, cultural and leisure activities in one place.",
+        "project.section3.title": "3. An innovative project",
+        "project.section3.content": "Initially born under the name SHOP'ART, the project evolved to become Novalia Center to better reflect its ambition:<br>• Combine commerce and art by integrating cultural and artistic spaces.<br>• Promote complementarity between the poles: medical, coworking, events, leisure, catering.<br>• Create a new economic and social dynamic for the benefit of residents and entrepreneurs.",
+        "project.section4.title": "4. Novalia in figures",
+        "project.section4.content": "10,000 m² gross, including 6,000 m² net marketable.<br>Over 150 premises from 12 to 80 m².<br>Dedicated poles: commerce, healthcare, coworking, events, children's leisure, food court, outlet.<br>A project designed to generate hundreds of direct and indirect jobs.",
+        "project.section5.title": "5. Territorial anchoring",
+        "project.section5.content": "Novalia Center is part of a logic of proximity and inclusion:<br>• Highlight local players (doctors, merchants, artisans, entrepreneurs).<br>• Encourage the establishment of small and medium-sized businesses in a modern, attractive environment.<br>• Support job creation and the city's economic vitality.",
+        "news.title": "News & Events",
+        "news.description": "Follow the latest news from Novalia Center and discover the events that punctuate the life of the project: construction progress, open days, professional meetings and cultural events.",
+        "location.title": "Our Location",
+        "footer.contact": "Contact",
+        "footer.address": "Tangier, Morocco",
+        "footer.links": "Quick links",
+        "footer.follow": "Follow us",
+        "footer.rights": "All rights reserved."
+      },
+      ar: {
+        "language": "العربية",
+        "language_fr": "الفرنسية",
+        "language_en": "الإنجليزية",
+        "language_ar": "العربية",
+        "menu.home": "الرئيسية",
+        "menu.about": "من نحن",
+        "menu.plans": "المخططات والتوفر",
+        "menu.poles": "الأقطاب",
+        "poles.commerce": "التجارة والمطاعم",
+        "poles.medical": "القطب الطبي",
+        "poles.coworking": "المساحات المشتركة وحضانة الأعمال",
+        "poles.cultural": "المساحات الثقافية والفنية",
+        "poles.leisure": "الترفيه",
+        "poles.kids": "الأطفال ونوفاليا كيدز",
+        "poles.outlet": "التخفيضات/التصفيات",
+        "poles.food": "ساحة الطعام",
+        "menu.events": "الفعاليات والمعرض",
+        "menu.investors": "المستثمرون",
+        "hero.title": "نوفاليا سنتر - في قلب طنجة",
+        "hero.description": "نوفاليا سنتر هو مركز اقتصادي حضري مبتكر، يجمع بين التجارة والرعاية الصحية ومساحات العمل المشتركة والثقافة والترفيه في مكان واحد. صمم لدعم الاقتصاد المحلي، يعزز التجارة المحلية، ويخلق فرصًا للرواد الأعمال ويوفر مساحة عصرية وديناميكية لسكان المدينة.",
+        "hero.contact": "اتصل بنا",
+        "hero.discover": "اكتشف المشروع",
+        "about.title": "عن نوفاليا سنتر",
+        "about.description": "نوفاليا سنتر هو سوق حديث يقدم محلات تجارية للبيع والإيجار. يحتوي على حوالي 200 محل، بمساحات تتراوح من 10م² إلى 150م². إنه المكان المثالي للاستثمار والعمل وتطوير أنشطتك في قلب طنجة. صمم لدعم الاقتصاد المحلي، يعزز التجارة المحلية، ويخلق فرصًا للرواد الأعمال ويوفر مساحة عصرية وديناميكية لسكان المدينة.",
+        "project.title": "مشروعنا",
+        "project.section1.title": "1. مقدمة",
+        "project.section1.content": "نوفاليا سنتر هو مركز اقتصادي حضري من الجيل الجديد، صمم لتقريب التجارة والصحة والابتكار والثقافة إلى قلب المدينة.<br>أكثر من مجرد مبنى، إنه فضاء للحياة والفرص، صمم لدعم الاقتصاد المحلي وتوفير إطار عصري للرواد الأعمال والمهنيين والعائلات.",
+        "project.section2.title": "2. الرؤية والرسالة",
+        "project.section2.vision_label": "رؤيتنا:",
+        "project.section2.vision": "إنشاء شبكة من المراكز الحضرية التي تنشط الأحياء، وتعزز التجارة المحلية وتشجع الابتكار.",
+        "project.section2.mission_label": "رسالتنا:",
+        "project.section2.mission": "توفير مساحة عصرية ووظيفية يسهل الوصول إليها، تجمع في مكان واحد بين الأنشطة التجارية والطبية والمهنية والثقافية والترفيهية.",
+        "project.section3.title": "3. مشروع مبتكر",
+        "project.section3.content": "ولد المشروع في البداية تحت اسم SHOP'ART، ثم تطور ليصبح نوفاليا سنتر ليعكس طموحه بشكل أفضل:<br>• الجمع بين التجارة والفن، من خلال دمج المساحات الثقافية والفنية.<br>• تعزيز التكامل بين الأقطاب: الطبية، ومساحات العمل المشتركة، والفعاليات، والترفيه، والمطاعم.<br>• خلق ديناميكية اقتصادية واجتماعية جديدة لخدمة السكان والرواد الأعمال.",
+        "project.section4.title": "4. نوفاليا في أرقام",
+        "project.section4.content": "10000 م² إجمالي، منها 6000 م² صافية قابلة للتسويق.<br>أكثر من 150 وحدة من 12 إلى 80 م².<br>أقطاب مخصصة: التجارة، الصحة، مساحات العمل المشتركة، الفعاليات، ترفيه الأطفال، ساحة الطعام، التخفيضات.<br>مشروع مصمم لتوليد مئات الوظائف المباشرة وغير المباشرة.",
+        "project.section5.title": "5. الانتماء الترابي",
+        "project.section5.content": "يندرج نوفاليا سنتر في إطار منطق القرب والشمولية:<br>• إبراز الفاعلين المحليين (الأطباء، التجار، الحرفيون، رواد الأعمال).<br>• تشجيع إقامة المؤسسات الصغيرة والمتوسطة في بيئة عصرية وجذابة.<br>• دعم خلق فرص العمل والح vitality الاقتصادية للمدينة.",
+        "news.title": "الأخبار والفعاليات",
+        "news.description": "تابع أخبار نوفاليا سنتر واكتشف الفعاليات التي تزين حياة المشروع: تقدم ورشة البناء، الأبواب المفتوحة، اللقاءات المهنية والأنشطة الثقافية.",
+        "location.title": "موقعنا",
+        "footer.contact": "اتصل",
+        "footer.address": "طنجة، المغرب",
+        "footer.links": "روابط سريعة",
+        "footer.follow": "تابعنا",
+        "footer.rights": "جميع الحقوق محفوظة."
+      }
+    };
+
+    // تحديد اللغة الافتراضية
+    let currentLang = 'fr';
+
+    // وظيفة تغيير اللغة
+    function changeLanguage(lang) {
+      currentLang = lang;
+      
+      // تغيير سمة الاتجاه للغة العربية
+      if (lang === 'ar') {
+        document.body.setAttribute('dir', 'rtl');
+      } else {
+        document.body.removeAttribute('dir');
+      }
+      
+      // تحديث جميع العناصر التي تحتوي على بيانات الترجمة
+       document.querySelectorAll('[data-translate]').forEach(element => {
+       const key = element.getAttribute('data-translate');
+       if (translations[lang][key]) {
+       if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+       element.value = translations[lang][key];
+      } else {
+       element.innerHTML = translations[lang][key];
+      }
+      }
+      });
+      
+      document.querySelector('#languageButton img').src = flagImages[lang];
+      document.getElementById('currentLanguage').textContent = translations[lang]['language'];
+      
+      // حفظ اللغة في التخزين المحلي
+      localStorage.setItem('selectedLanguage', lang);
+    }
+
+    // تهيئة منتقي اللغة
+    document.addEventListener('DOMContentLoaded', function() {
+      const languageButton = document.getElementById('languageButton');
+      const languageOptions = document.getElementById('languageOptions');
+      
+      // فتح/إغلاق قائمة اللغات
+      languageButton.addEventListener('click', function(e) {
+        e.stopPropagation();
+        languageOptions.classList.toggle('show');
+      });
+      
+      // اختيار لغة جديدة
+      document.querySelectorAll('.language-option').forEach(option => {
+        option.addEventListener('click', function() {
+          const lang = this.getAttribute('data-lang');
+          changeLanguage(lang);
+          languageOptions.classList.remove('show');
+        });
+      });
+      
+      // إغلاق قائمة اللغات عند النقر خارجها
+      document.addEventListener('click', function() {
+        languageOptions.classList.remove('show');
+      });
+      
+      // منع إغلاق القائمة عند النقر داخلها
+      languageOptions.addEventListener('click', function(e) {
+        e.stopPropagation();
+      });
+      
+      // تحميل اللغة المحفوظة مسبقاً إذا وجدت
+      const savedLanguage = localStorage.getItem('selectedLanguage');
+      if (savedLanguage && translations[savedLanguage]) {
+        changeLanguage(savedLanguage);
+      }
+    });
+
+    // وظيفة الكشف عن العناصر عند التمرير
+    const reveals = document.querySelectorAll('.reveal');
+    function revealOnScroll() {
+      for (let i = 0; i < reveals.length; i++) {
+        const windowHeight = window.innerHeight;
+        const revealTop = reveals[i].getBoundingClientRect().top;
+        const revealPoint = 100;
+        if (revealTop < windowHeight - revealPoint) {
+          reveals[i].classList.add('active');
+        }
+      }
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+  </script>
+   
+</body>
+</html>

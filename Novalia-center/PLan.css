@@ -1,0 +1,121 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f7f6f4;
+      margin: 0;
+      color: #1a202c;
+    }
+    header {
+      background: #1e3a5f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 { margin: 0; }
+
+    .accordion {
+      max-width: 900px;
+      margin: 20px auto;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid #ddd;
+    }
+    logo {
+  margin-left: -35px; /* اسحبها لليسار (غيّر الرقم حسب رغبتك) */
+}
+
+.logo-img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #001486ea;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.08);
+}
+
+    .accordion-header {
+      background: #e9b949;
+      padding: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #1e3a5f;
+    }
+
+    .accordion-header:hover {
+      background: #f0c85a;
+    }
+
+    .accordion-content {
+      display: none;
+      padding: 20px;
+      background: white;
+    }
+
+    .accordion-content img {
+      max-width: 20%;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      display: block;       /* يجعلها عنصر بلوك */
+      margin-left: auto;    /* أوتوماتيك من اليسار */
+      margin-right: auto;   /* أوتوماتيك من اليمين */
+      width: 300px;         /* حجم الصورة (اختياري) */
+}
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #1e3a5f;
+      color: white;
+    }
+
+    .status-disponible {
+      background: #fff8dc;
+      color: #1e3a5f;
+      font-weight: bold;
+    }
+    .status-reserve {
+      background: #1e3a5f;
+      color: white;
+      font-weight: bold;
+    }
+    .status-vendu {
+      background: #fff;
+      color: #aaa;
+      text-decoration: line-through;
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn-whatsapp:hover {
+      background: #1ebe5d;
+    }
